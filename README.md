@@ -5,10 +5,10 @@ all solutions and a semi sensible library to help me. 2024 I managed to achieve 
 
 <!-- AOC TILES BEGIN -->
 <h1 align="center">
-  Advent of Code - 198/520 ⭐
+  Advent of Code - 202/550 ⭐
 </h1>
 <h1 align="center">
-  2025 - 20 ⭐ - Go
+  2025 - 24 ⭐ - Go
 </h1>
 <a href="2025/Day01/main.go">
   <img src=".aoc_tiles/tiles/2025/01.png" width="161px">
@@ -39,6 +39,12 @@ all solutions and a semi sensible library to help me. 2024 I managed to achieve 
 </a>
 <a href="2025/Day10/main.go">
   <img src=".aoc_tiles/tiles/2025/10.png" width="161px">
+</a>
+<a href="2025/Day11/main.go">
+  <img src=".aoc_tiles/tiles/2025/11.png" width="161px">
+</a>
+<a href="2025/Day12/main.go">
+  <img src=".aoc_tiles/tiles/2025/12.png" width="161px">
 </a>
 <h1 align="center">
   2024 - 50 ⭐ - Go

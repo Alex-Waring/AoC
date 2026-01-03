@@ -1,6 +1,7 @@
 **/*input.txt
 **/output.txt
 **/example.txt
+**/example2.txt
 .aoc_tiles/*
 !.aoc_tiles/tiles/
 session.cookie
